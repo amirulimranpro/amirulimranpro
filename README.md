@@ -39,5 +39,5 @@ Targeting entry-level **Data Analyst**, **BI Analyst**, **Reporting Analyst**, *
 
 ## Contact
 - **Email:** `amirulimran.pro@gmail.com`
-- **LinkedIn:** `[Insert LinkedIn URL]`
+- **LinkedIn:** `www.linkedin.com/in/amirul-imran-pro2000`
 - **Location:** Malaysia
