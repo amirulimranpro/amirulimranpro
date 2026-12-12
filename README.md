@@ -2,7 +2,7 @@
 
 **Aspiring Data Analyst | SQL • Excel • Power BI**
 
-IT graduate and former software developer transitioning into entry-level Data Analyst, Reporting Analyst, and Business Intelligence roles in Malaysia. I turn raw operational and public datasets into reliable SQL models, structured Excel workbooks, and clear Power BI dashboards for business reporting.
+Science Computer graduate and former software developer transitioning into entry-level Data Analyst, Reporting Analyst, and Business Intelligence roles in Malaysia. I turn raw operational and public datasets into reliable SQL models, structured Excel workbooks, and clear Power BI dashboards for business reporting.
 
 ---
 
